@@ -1,0 +1,11 @@
+{
+  "name": "1111",          // 项目名，与仓库名一致
+  "version": "1.0.0",      // 版本号（随意）
+  "dependencies": {        // 后端必需依赖（与server.js引入对应）
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "scripts": {             // 启动命令（Vercel自动执行）
+    "start": "node server.js"
+  }
+}
